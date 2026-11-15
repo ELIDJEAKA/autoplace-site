@@ -37,9 +37,45 @@ const AUDIENCE = [
 ];
 
 const STEPS = [
-  { title: 'Créez votre compte', text: 'Renseignez votre activité et vos coordonnées depuis l’espace professionnel.' },
-  { title: 'Faites vérifier votre activité', text: 'Notre équipe valide votre profil pour garantir la confiance des acheteurs.' },
-  { title: 'Publiez et recevez des demandes', text: 'Mettez en ligne votre stock et répondez aux clients depuis votre tableau de bord.' },
+  {
+    title: 'Créez votre compte professionnel',
+    text: 'Choisissez votre profil, vendeur ou dépanneur, puis renseignez votre activité et vos coordonnées.',
+  },
+  { title: 'Faites vérifier votre activité', text: 'Notre équipe valide votre profil pour garantir la confiance des clients.' },
+  {
+    title: 'Recevez des demandes',
+    text: 'Vendeurs : publiez votre stock et répondez depuis le tableau de bord. Dépanneurs : recevez les missions dans l’application.',
+  },
+];
+
+const TOWING: { icon: IconName; title: string; text: string }[] = [
+  {
+    icon: 'smartphone',
+    title: 'Les missions dans votre poche',
+    text: 'Les demandes de remorquage de vos communes arrivent en notification dans l’application AutoEburni. Le premier dépanneur qui accepte prend la mission.',
+  },
+  {
+    icon: 'cash',
+    title: 'Un prix clair',
+    text: 'Le barème AutoEburni sert de référence. Vous pouvez proposer un autre prix : le client l’accepte avant votre départ. Règlement sur place.',
+  },
+  {
+    icon: 'pin',
+    title: 'Suivi sur la carte',
+    text: 'Le client vous voit arriver sur la carte avec le temps estimé. Vous voyez sa position et l’itinéraire jusqu’à lui.',
+  },
+  {
+    icon: 'star',
+    title: 'Votre réputation',
+    text: 'Après chaque intervention, le client note le service. Les meilleurs dépanneurs se distinguent.',
+  },
+];
+
+const TOWING_SIGNUP = [
+  'Nom de votre activité et numéro de téléphone',
+  'Immatriculation et type de votre remorqueur (photo facultative)',
+  'Nom et prénom du chauffeur (photo facultative)',
+  'Communes que vous couvrez',
 ];
 
 export function Vendeurs() {
@@ -59,7 +95,7 @@ export function Vendeurs() {
           </p>
           <div className="btn-row">
             <a className="btn btn--signal" href={config.dashboardRegister}>
-              Créer mon compte vendeur <Icon name="arrow" size={18} />
+              Créer mon compte professionnel <Icon name="arrow" size={18} />
             </a>
             <a className="btn btn--ghost-light" href={config.dashboardLogin}>
               J'ai déjà un compte
@@ -108,6 +144,50 @@ export function Vendeurs() {
           </Reveal>
           <Reveal className="split__visual" variant="right" delay={120}>
             <PhoneMockup screens={['profil']} />
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="section" id="depanneurs" aria-labelledby="towing-title">
+        <div className="container">
+          <Reveal className="section__head">
+            <p className="eyebrow">Dépanneurs</p>
+            <h2 id="towing-title">Vous êtes dépanneur ? Recevez des missions près de chez vous</h2>
+            <p>
+              Les automobilistes en panne demandent un remorquage depuis l’application. AutoEburni alerte les
+              dépanneurs disponibles de la commune : vous acceptez, vous appelez le client, vous intervenez.
+            </p>
+          </Reveal>
+          <ul className="cards cards--4">
+            {TOWING.map((b, i) => (
+              <Reveal as="li" className="card card--lift" key={b.title} delay={i * 80}>
+                <span className="icon-tile">
+                  <Icon name={b.icon} />
+                </span>
+                <h3>{b.title}</h3>
+                <p>{b.text}</p>
+              </Reveal>
+            ))}
+          </ul>
+          <Reveal className="split__copy" delay={120}>
+            <h3>Ce qu’il faut pour vous inscrire</h3>
+            <ul className="checks">
+              {TOWING_SIGNUP.map((a) => (
+                <li key={a}>
+                  <Icon name="check" size={18} />
+                  <span>{a}</span>
+                </li>
+              ))}
+            </ul>
+            <p>
+              Pas de mot de passe : une fois votre compte validé, connectez-vous dans l’application avec votre numéro
+              de téléphone et un code PIN.
+            </p>
+            <div className="btn-row">
+              <a className="btn btn--primary" href={config.dashboardRegisterProvider}>
+                Créer mon compte dépanneur <Icon name="truck" size={18} />
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

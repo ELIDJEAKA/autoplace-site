@@ -148,6 +148,10 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: 'Je suis garagiste ou concessionnaire, comment rejoindre AutoEburni ?',
-    a: "Créez votre compte vendeur depuis l'espace professionnel. Après vérification de votre activité, vous pourrez publier votre stock, apparaître sur la carte et recevoir les demandes des clients.",
+    a: "Créez votre compte professionnel (profil Vendeur) depuis l'espace professionnel. Après vérification de votre activité, vous pourrez publier votre stock, apparaître sur la carte et recevoir les demandes des clients.",
+  },
+  {
+    q: 'Je suis dépanneur, comment recevoir des missions ?',
+    a: "Créez votre compte professionnel avec le profil Dépanneur : votre remorqueur, votre chauffeur et les communes que vous couvrez. Après validation par notre équipe, connectez-vous dans l'application AutoEburni avec votre numéro et un code PIN : les demandes de remorquage de vos communes vous arrivent en notification.",
   },
 ];

@@ -26,7 +26,8 @@ export function Footer() {
           <h2 className="site-footer__title">Professionnels</h2>
           <ul>
             <li><a href={config.dashboardLogin}>Espace professionnel</a></li>
-            <li><a href={config.dashboardRegister}>Créer un compte vendeur</a></li>
+            <li><a href={config.dashboardRegister}>Créer un compte professionnel</a></li>
+            <li><a href={config.dashboardRegisterProvider}>Devenir dépanneur partenaire</a></li>
           </ul>
         </div>
         <div>

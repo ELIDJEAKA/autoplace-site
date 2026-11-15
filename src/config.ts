@@ -5,6 +5,8 @@ export const config = {
   dashboardUrl: dashboard,
   dashboardLogin: `${dashboard}/login`,
   dashboardRegister: `${dashboard}/register`,
+  /** Inscription d'un dépanneur (profil « Dépanneur » présélectionné). */
+  dashboardRegisterProvider: `${dashboard}/register?type=depanneur`,
   playStoreUrl: clean(import.meta.env.VITE_PLAY_STORE_URL),
   appStoreUrl: clean(import.meta.env.VITE_APP_STORE_URL),
   contactEmail: clean(import.meta.env.VITE_CONTACT_EMAIL) || 'autoeburni@gmail.com',
