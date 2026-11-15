@@ -96,9 +96,6 @@ export function Header() {
             <a className="market-link" href={config.marketplaceUrl}>
               <Icon name="store" size={18} /> Marketplace
             </a>
-            <Link to="/services#depannage" className="sos-link">
-              <Icon name="alert" size={18} /> SOS 24h/24
-            </Link>
             <a className="btn btn--signal btn--sm" href={config.dashboardLogin}>
               Espace professionnel
             </a>
