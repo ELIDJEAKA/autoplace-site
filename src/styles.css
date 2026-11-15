@@ -486,6 +486,17 @@ a.store-btn:hover {
   margin-top: 16px;
 }
 
+.main-nav a.market-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  padding: 8px 4px;
+  min-height: 44px;
+  color: inherit;
+  font-weight: 600;
+}
+
 .main-nav a.sos-link {
   display: inline-flex;
   align-items: center;

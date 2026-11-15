@@ -1,7 +1,11 @@
 const clean = (v: string | undefined) => (v ?? '').trim();
 const dashboard = (clean(import.meta.env.VITE_DASHBOARD_URL) || 'https://preview-espace-vendeurs.autoeburni.ci').replace(/\/+$/, '');
 
+const marketplace = (clean(import.meta.env.VITE_MARKETPLACE_URL) || 'https://preview-services.autoeburni.ci').replace(/\/+$/, '');
+
 export const config = {
+  /** Marketplace (site web : annonces, location, pièces, services). */
+  marketplaceUrl: marketplace,
   dashboardUrl: dashboard,
   dashboardLogin: `${dashboard}/login`,
   dashboardRegister: `${dashboard}/register`,

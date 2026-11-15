@@ -248,12 +248,12 @@ export function Home() {
               <AppButtons className="hero__stores" />
             </div>
             <div className="btn-row enter" style={{ '--d': '760ms' } as CSSProperties}>
-              <a className="btn btn--signal" href={config.dashboardRegister}>
-                Espace professionnel <Icon name="arrow" size={18} className="btn__arrow" />
+              <a className="btn btn--signal" href={config.marketplaceUrl}>
+                Voir les annonces <Icon name="arrow" size={18} className="btn__arrow" />
               </a>
-              <Link className="btn btn--ghost-light" to="/services">
-                Découvrir les services
-              </Link>
+              <a className="btn btn--ghost-light" href={config.dashboardRegister}>
+                Espace professionnel
+              </a>
             </div>
           </div>
           <div className="hero__visual">

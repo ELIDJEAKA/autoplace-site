@@ -16,6 +16,7 @@ export function Footer() {
         <nav aria-label="Liens du site">
           <h2 className="site-footer__title">Découvrir</h2>
           <ul>
+            <li><a href={config.marketplaceUrl}>Marketplace : annonces, location, pièces</a></li>
             <li><Link to="/services">Nos services</Link></li>
             <li><Link to="/vendeurs">Vendeurs</Link></li>
             <li><Link to="/a-propos">À propos</Link></li>

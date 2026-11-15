@@ -93,6 +93,9 @@ export function Header() {
             />
           </div>
           <div className="main-nav__actions" style={{ '--i': NAV.length } as CSSProperties}>
+            <a className="market-link" href={config.marketplaceUrl}>
+              <Icon name="store" size={18} /> Marketplace
+            </a>
             <Link to="/services#depannage" className="sos-link">
               <Icon name="alert" size={18} /> SOS 24h/24
             </Link>
